@@ -1,10 +1,10 @@
-FROM node:26.13.1 AS deps
+FROM node:26.14.0 AS deps
 
 WORKDIR /app
 COPY package.json yarn.lock ./
 RUN yarn install --frozen-lockfile
 
-FROM node:26.13.1 AS builder
+FROM node:26.14.0 AS builder
 
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
