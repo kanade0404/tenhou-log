@@ -3,7 +3,12 @@ module.exports = {
     browser: true,
     es2021: true,
   },
-  extends: ['plugin:react/recommended', 'google', 'standard-with-typescript', 'prettier'],
+  extends: [
+    'plugin:react/recommended',
+    'google',
+    'standard-with-typescript',
+    'plugin:prettier/recommended',
+  ],
   parser: '@typescript-eslint/parser',
   parserOptions: {
     project: ['tsconfig.json'],
@@ -13,7 +18,7 @@ module.exports = {
     ecmaVersion: 'latest',
     sourceType: 'module',
   },
-  plugins: ['react', '@typescript-eslint', 'import', 'prettier'],
+  plugins: ['react', '@typescript-eslint', 'import'],
   settings: {
     react: {
       version: 'detect',
@@ -33,6 +38,5 @@ module.exports = {
       },
     ],
     'space-before-function-paren': ['error', 'never'],
-    'prettier/prettier': 'error',
   },
 }

@@ -2,5 +2,16 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "github>kanade0404/renovate-config"
+  ],
+  "packageRules": [
+    {
+      "description": "Keep prettier and eslint-plugin/config-prettier in the same PR so Prettier 3 does not land without a compatible ESLint plugin",
+      "groupName": "Prettier families",
+      "matchPackageNames": [
+        "eslint-config-prettier",
+        "eslint-plugin-prettier",
+        "prettier"
+      ]
+    }
   ]
 }
