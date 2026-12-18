@@ -1,4 +1,4 @@
-FROM node:26.15.0 AS node-base
+FROM node:26.15.1 AS node-base
 # Official Node 25+ images no longer ship yarn.
 RUN npm install -g yarn@1.22.22
 
