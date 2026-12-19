@@ -5,7 +5,7 @@ go 1.26.10
 require (
 	ariga.io/atlas v1.4.0
 	cloud.google.com/go/secretmanager v1.26.0
-	cloud.google.com/go/storage v1.71.1
+	cloud.google.com/go/storage v1.72.0
 	entgo.io/ent v0.14.6
 	github.com/PuerkitoBio/goquery v1.14.0
 	github.com/google/go-cmp v0.7.0
